@@ -1,0 +1,3 @@
+﻿  Main.cpp
+C:\Users\tommy\OneDrive\Documents\School\Classes\2025-2026\Fall - 2025\Computer Programing C++\Week 6\TY.MathQuiz\TY.MathQuiz.UI\Main.cpp(35,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  TY.MathQuiz.UI.vcxproj -> C:\Users\tommy\OneDrive\Documents\School\Classes\2025-2026\Fall - 2025\Computer Programing C++\Week 6\TY.MathQuiz\x64\Debug\TY.MathQuiz.UI.exe
